@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "霞町三◯一ノ一｜西麻布 割烹料理",
+    "weeklyHours": {
+      "日曜日の営業時間": "",
+      "月曜日の営業時間": "17:00-23:00",
+      "火曜日の営業時間": "17:00-23:00",
+      "水曜日の営業時間": "17:00-23:00",
+      "木曜日の営業時間": "17:00-23:00",
+      "金曜日の営業時間": "17:00-23:00",
+      "土曜日の営業時間": "17:00-23:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=15703299230426693828"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=15703299230426693828",
+    "https://restaurant.ikyu.com/111844",
+    "https://tabelog.com/tokyo/A1307/A130701/13025260/",
+    "http://www.301-1.com/"
+  ],
+  "photoSource": {
+    "folder": "1JFnrZRmqng5BbOMjBJI4FbdIhmzoMpIg",
+    "hero": {
+      "driveId": "1_9mTa8l219IvHfq-3CkBo03lDTe-6RoO",
+      "title": "LINE_ALBUM_霞町301-1_260912_2.jpg",
+      "width": 1400,
+      "height": 933
+    },
+    "detail": {
+      "driveId": "1JvUamzK6Y1s0XErfbxlrTi_DQV5s9wCO",
+      "title": "スクリーンショット 2026-09-10 18.07.06.png",
+      "width": 1332,
+      "height": 1044
+    }
+  },
+  "omissions": [
+    "アクセス分数は投稿と予約媒体に差があるため一休側の徒歩8/10/12分を暫定採用、Google確認優先。",
+    "チャージは食べログ500円と一休550/1100円で相違、数値は省略して予約時確認。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
